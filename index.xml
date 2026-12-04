@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1.0" name="CrunchyReaScripts">
+
+  <!-- Scripts -->
+  <category name="Scripts">
+    <reapack name="ct_breather.lua" type="script" desc="voiceover breath editor">
+     <version name="1.0" author="crunchtone99" time="04-12-2026">
+        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_breather.lua</source>
+      </version>
+    </reapack>
+  </category>
+
+
+</index>
