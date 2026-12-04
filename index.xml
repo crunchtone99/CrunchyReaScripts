@@ -3,9 +3,15 @@
 
   <!-- Scripts -->
   <category name="Scripts">
-    <reapack name="ct_breather.lua" type="script" desc="voiceover breath editor">
+    <reapack name="ct_breather.lua" type="script" desc="breather - voiceover breath editor">
      <version name="1.0" author="crunchtone99" time="04-12-2026">
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_breather.lua</source>
+      </version>
+    </reapack>
+    
+    <reapack name="ct_jumper.lua" type="script" desc="jumper - timeline navigator">
+     <version name="1.0" author="crunchtone99" time="04-12-2026">
+        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_jumper.lua</source>
       </version>
     </reapack>
   </category>
