@@ -1,8 +1,8 @@
 -- @description ct_jumper - segmented cursor navigation
--- @version 0.3
+-- @version 0.4
 -- @requires ReaImGui 0.9+
 local r=reaper
-local title="ct_jumper v0.3"
+local title="ct_jumper v0.4"
 if not r.ImGui_GetBuiltinPath then return r.MB("ReaImGui 0.9+ required.",title,0) end
 local I=dofile(r.ImGui_GetBuiltinPath().."/imgui.lua")("0.9")
 local ctx=I.CreateContext(title)
@@ -38,10 +38,11 @@ local function itemInfo()
   return it,r.GetMediaItemInfo_Value(it,"D_POSITION"),r.GetMediaItemInfo_Value(it,"D_LENGTH")
 end
 local function marker()
-  local byName=query:sub(1,1)=="'"
+  local byName=query:sub(1,1)==" "
   local name=byName and query:sub(2) or query
   assert(name~="","Enter a number or name.")
-  local id=not byName and tonumber(name)
+  assert(byName or query:match("^%d+$"),"Enter a number, or put a space before the name.")
+  local id=not byName and tonumber(query)
   local _,markers,regions=r.CountProjectMarkers(project)
   local found
   for i=0,markers+regions-1 do
@@ -179,9 +180,9 @@ local function loop()
       I.SetTooltip(ctx,[[+    Forward from cursor
 -    Backward from cursor
 i    From the selected item's left edge
-s    From the source start (Time or Frames)
-m    Marker by number or name: m12 or m'Intro
-r    Region by number or name: r3 or r'Chorus]])
+s    From the source start
+m    Marker by number or name: m12 or m Intro
+r    Region by number or name: r3 or r Chorus]])
     end
     if named() then
       I.Text(ctx,prefix..query.."|")
