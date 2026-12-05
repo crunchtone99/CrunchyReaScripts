@@ -13,7 +13,7 @@
      <version name="1.0" author="crunchtone99" time="04-12-2026">
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_jumper.lua</source>
       </version>
-       <version name="0.4" author="crunchtone99">
+       <version name="1.1" author="crunchtone99">
     <changelog><![CDATA[
 - Jump to a marker or region by name using a space: m Intro or r Chorus.
 - Jump by number without a space: m12 or r3.
