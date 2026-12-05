@@ -1,5 +1,5 @@
 -- @description ct_jumper - segmented cursor navigation
--- @version 0.4
+-- @version 1.4
 -- @requires ReaImGui 0.9+
 local r=reaper
 local title="ct_jumper v0.4"
