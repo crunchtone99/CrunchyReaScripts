@@ -1,8 +1,8 @@
 -- @description ct_jumper - segmented cursor navigation
--- @version 1.4
+-- @version 1.1
 -- @requires ReaImGui 0.9+
 local r=reaper
-local title="ct_jumper v0.4"
+local title="ct_jumper"
 if not r.ImGui_GetBuiltinPath then return r.MB("ReaImGui 0.9+ required.",title,0) end
 local I=dofile(r.ImGui_GetBuiltinPath().."/imgui.lua")("0.9")
 local ctx=I.CreateContext(title)
