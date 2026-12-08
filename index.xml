@@ -25,7 +25,7 @@
 
     <reapack name="ct_chitter.lua" type="script" desc="chitter - channel splitter and joiner">
      <version name="1.0" author="crunchtone99" time="08-12-2026">
-        <source main="main"></source>
+        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_chitter.lua</source>
       </version>
     </reapack>
     
