@@ -3,13 +3,13 @@
 
   <!-- Scripts -->
   <category name="Scripts">
-    <reapack name="ct_breather.lua" type="script" desc="breather - voiceover breath editor">
+    <reapack name="ct_breather.lua" type="script" desc="ct_breather - voiceover breath editor">
      <version name="1.0" author="crunchtone99" time="04-12-2026">
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_breather.lua</source>
       </version>
     </reapack>
     
-    <reapack name="ct_jumper.lua" type="script" desc="jumper - timeline navigator">
+    <reapack name="ct_jumper.lua" type="script" desc="ct_jumper - timeline navigator">
      <version name="1.0" author="crunchtone99" time="04-12-2026">
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_jumper.lua</source>
       </version>
@@ -23,7 +23,7 @@
   </version>
     </reapack>
 
-    <reapack name="ct_chitter.lua" type="script" desc="chitter - channel splitter and joiner">
+    <reapack name="ct_chitter.lua" type="script" desc="ct_chitter - channel splitter and joiner">
      <version name="1.0" author="crunchtone99" time="08-12-2026">
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_chitter.lua</source>
       </version>
