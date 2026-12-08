@@ -22,6 +22,13 @@
     <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/a832741ab7f6d395454939b9a02fc0a0c5f1375c/Scripts/ct_jumper.lua</source>
   </version>
     </reapack>
+
+    <reapack name="ct_chitter.lua" type="script" desc="chitter - channel splitter and joiner">
+     <version name="1.0" author="crunchtone99" time="08-12-2026">
+        <source main="main"></source>
+      </version>
+    </reapack>
+    
   </category>
 
 
