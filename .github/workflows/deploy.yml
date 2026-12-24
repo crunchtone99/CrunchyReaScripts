@@ -1,0 +1,48 @@
+name: Update ReaPack Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reapack-index
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Install ReaPack Indexer
+        run: gem install reapack-index --no-document
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Update index
+        run: |
+          reapack-index --scan Scripts --no-amend --no-commit
+          git add index.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Update ReaPack index"
+            git push origin HEAD:main
+          fi
