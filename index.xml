@@ -5,6 +5,9 @@
   <category name="Scripts">
     <reapack name="ct_breather.lua" type="script" desc="ct_breather - voiceover breath editor">
      <version name="1.0" author="crunchtone99" time="04-12-2026">
+       <changelog><![CDATA[
+I don't want to hear your breath. Stop breathing.
+]]></changelog>
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_breather.lua</source>
       </version>
     </reapack>
@@ -31,6 +34,13 @@
          - join mono tracks to multitrack
 ]]></changelog>
         <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_chitter.lua</source>
+      </version>
+    </reapack>
+
+    <reapack name="ct_painter.lua" type="script" desc="ct_painter - soft color palette">
+     <version name="1.0" author="crunchtone99" time="24-12-2026">
+       <changelog><![CDATA[ easy to apply colors with no pain in your eyes]]></changelog>
+        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_painter.lua</source>
       </version>
     </reapack>
     
