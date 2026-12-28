@@ -13,17 +13,21 @@ I don't want to hear your breath. Stop breathing.
     </reapack>
     
     <reapack name="ct_jumper.lua" type="script" desc="ct_jumper - timeline navigator">
-     <version name="1.0" author="crunchtone99" time="04-12-2026">
-        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_jumper.lua</source>
-      </version>
-       <version name="1.1" author="crunchtone99">
-    <changelog><![CDATA[
+      <version name="0.4" author="crunchtone99" time="2026-12-05T09:09:18Z">
+        <changelog><![CDATA[
 - Jump to a marker or region by name using a space: m Intro or r Chorus.
 - Jump by number without a space: m12 or r3.
 - Updated modifier hints and shortened the source-time hint.
 ]]></changelog>
-    <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/a832741ab7f6d395454939b9a02fc0a0c5f1375c/Scripts/ct_jumper.lua</source>
-  </version>
+        <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/a832741ab7f6d395454939b9a02fc0a0c5f1375c/Scripts/ct_jumper.lua</source>
+      </version>
+      <version name="1.0" author="crunchtone99" time="2026-12-04T17:37:58Z">
+        <changelog><![CDATA[Original ReaPack release 1.0; the script header identifies this historical code as 0.3.]]></changelog>
+        <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/0899bd377eb41a512e1932857c14db9a3a002367/Scripts/ct_jumper.lua</source>
+      </version>
+      <version name="1.1" author="crunchtone99" time="2026-12-05T09:16:07Z">
+        <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/7825224966889e11851511be693a48b4c15546fb/Scripts/ct_jumper.lua</source>
+      </version>
     </reapack>
 
     <reapack name="ct_chitter.lua" type="script" desc="ct_chitter - channel splitter and joiner">
@@ -38,9 +42,12 @@ I don't want to hear your breath. Stop breathing.
     </reapack>
 
     <reapack name="ct_painter.lua" type="script" desc="ct_painter - soft color palette">
-     <version name="1.0" author="crunchtone99" time="24-12-2026">
-       <changelog><![CDATA[ easy to apply colors with no pain in your eyes]]></changelog>
-        <source main="main">https://github.com/crunchtone99/CrunchyReaScripts/raw/refs/heads/main/Scripts/ct_painter.lua</source>
+      <version name="1.0" author="crunchtone99" time="2026-12-24T13:40:36Z">
+        <changelog><![CDATA[ easy to apply colors with no pain in your eyes]]></changelog>
+        <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/f49aa8d28ccd596218a207f4e44ba8e36023fb71/Scripts/ct_painter.lua</source>
+      </version>
+      <version name="1.1" author="crunchtone99" time="2026-12-24T13:58:01Z">
+        <source main="main">https://raw.githubusercontent.com/crunchtone99/CrunchyReaScripts/a8eef5a99a5bb6bfbe984b313722910fad270070/Scripts/ct_painter.lua</source>
       </version>
     </reapack>
     
